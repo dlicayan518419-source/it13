@@ -1,0 +1,20 @@
+# Create .gitignore to exclude unnecessary files
+@"
+## Visual Studio
+.vs/
+bin/
+obj/
+Debug/
+Release/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Bb]in/
+[Oo]bj/
+*.dll
+*.exe
+*.pdb
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
